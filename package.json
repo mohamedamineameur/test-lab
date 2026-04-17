@@ -19,6 +19,9 @@
   "bin": {
     "lab-test": "./src/cli.mjs"
   },
+  "files": [
+    "src"
+  ],
   "scripts": {
     "test": "node src/cli.mjs",
     "test:pw": "playwright test -c playwright.config.example.mjs",

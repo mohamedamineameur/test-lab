@@ -399,8 +399,8 @@ env:
 ### Before publishing
 
 1. Bump **`version`** in `package.json`.
-2. Ensure **`files`** field exists if you publish only a subset (optional); by default npm packs everything not in `.npmignore` / `.gitignore` rules.
-3. Run **`npm pack --dry-run`** to inspect the tarball.
+2. The **`files`** field in `package.json` is an **allow-list**: only `src/` (plus files npm always includes, such as `README.md` and `package.json`) is shipped—examples, local Playwright config, and other repo noise stay out of the tarball.
+3. Run **`npm pack --dry-run`** to inspect the tarball before `npm publish`.
 
 ### Consuming as a dependency
 
@@ -461,7 +461,7 @@ These may be added later without breaking the core `describe` / `it` / `Kind` mo
 
 ## License
 
-MIT — see the `license` field in [`package.json`](./package.json).
+MIT — full text in [`LICENSE`](./LICENSE); SPDX identifier in [`package.json`](./package.json) (`"license": "MIT"`).
 
 ---
 
